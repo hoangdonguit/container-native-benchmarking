@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480.00" y="31.00" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#111827">Benchmark Validity — JMeter Throughput Ceiling</text>
+<text x="480.00" y="55.00" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#4b5563">Increasing virtual users approached the configured 5,000 RPS cap</text>
+<line x1="100" y1="450.00" x2="915" y2="450.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="88.00" y="455.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#4b5563">0.0</text>
+<line x1="100" y1="375.00" x2="915" y2="375.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="88.00" y="380.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#4b5563">2000.0</text>
+<line x1="100" y1="300.00" x2="915" y2="300.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="88.00" y="305.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#4b5563">4000.0</text>
+<line x1="100" y1="225.00" x2="915" y2="225.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="88.00" y="230.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#4b5563">6000.0</text>
+<line x1="100" y1="150.00" x2="915" y2="150.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="88.00" y="155.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#4b5563">8000.0</text>
+<line x1="100" y1="75.00" x2="915" y2="75.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="88.00" y="80.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#4b5563">10000.0</text>
+<line x1="100" y1="75" x2="100" y2="450" stroke="#111827" stroke-width="1.5"/>
+<text x="25" y="262.50" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#374151" transform="rotate(-90 25 262.50)">Achieved throughput (RPS)</text>
+<line x1="100" y1="450" x2="915" y2="450" stroke="#111827" stroke-width="1.5"/>
+<line x1="100.00" y1="450" x2="100.00" y2="456" stroke="#111827"/>
+<text x="100.00" y="477.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#111827">50 VU</text>
+<line x1="190.56" y1="450" x2="190.56" y2="456" stroke="#111827"/>
+<text x="190.56" y="477.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#111827">100 VU</text>
+<line x1="371.67" y1="450" x2="371.67" y2="456" stroke="#111827"/>
+<text x="371.67" y="477.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#111827">200 VU</text>
+<line x1="915.00" y1="450" x2="915.00" y2="456" stroke="#111827"/>
+<text x="915.00" y="477.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#111827">500 VU</text>
+<line x1="100" y1="262.50" x2="915" y2="262.50" stroke="#6b7280" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="911.00" y="254.50" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#4b5563">Configured ceiling: 5,000 RPS</text>
+<polyline points="100.00,359.35 190.56,269.14 371.67,262.57 915.00,262.56" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="100.00" cy="359.35" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+<circle cx="190.56" cy="269.14" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+<circle cx="371.67" cy="262.57" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+<circle cx="915.00" cy="262.56" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+<line x1="100" y1="515" x2="128" y2="515" stroke="#2563eb" stroke-width="4"/>
+<text x="138.00" y="520.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" text-anchor="start" fill="#111827">Legacy case 11</text>
+<polyline points="100.00,361.54 190.56,273.93 371.67,262.57 915.00,262.55" fill="none" stroke="#dc2626" stroke-width="3"/>
+<circle cx="100.00" cy="361.54" r="5" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<circle cx="190.56" cy="273.93" r="5" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<circle cx="371.67" cy="262.57" r="5" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<circle cx="915.00" cy="262.55" r="5" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<line x1="360" y1="515" x2="388" y2="515" stroke="#dc2626" stroke-width="4"/>
+<text x="398.00" y="520.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" text-anchor="start" fill="#111827">Legacy case 12</text>
+</svg>

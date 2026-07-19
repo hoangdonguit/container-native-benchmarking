@@ -1,0 +1,46 @@
+architecture_id,architecture,cpu_allocation,total_cpu,configured_rps,run,path,warmup_seconds,total_rows,analyzed_rows,malformed_rows,duration_seconds,achieved_rps,mean_ms,p50_ms,p95_ms,p99_ms,p999_ms,max_ms,error_count,error_rate_percent
+A,Direct Nginx,Nginx: 3.0 CPU,3.0,300,1,results/raw_vfinal2/caseA_300rps/run1.jtl,35,18089,7493,0,24.943,300.404923,1.648338,1.0,3.0,5.0,6.0,7,0,0.0
+A,Direct Nginx,Nginx: 3.0 CPU,3.0,300,2,results/raw_vfinal2/caseA_300rps/run2.jtl,35,18088,7490,0,24.935,300.380991,1.620561,1.0,3.0,4.0,5.0,5,0,0.0
+A,Direct Nginx,Nginx: 3.0 CPU,3.0,300,3,results/raw_vfinal2/caseA_300rps/run3.jtl,35,18087,7490,0,24.937,300.356899,1.561148,1.0,3.0,4.0,4.0,6,0,0.0
+A,Direct Nginx,Nginx: 3.0 CPU,3.0,300,4,results/raw_vfinal2/caseA_300rps/run4.jtl,35,18088,7489,0,24.922,300.497552,1.647483,1.0,3.0,5.0,5.512,6,0,0.0
+A,Direct Nginx,Nginx: 3.0 CPU,3.0,300,5,results/raw_vfinal2/caseA_300rps/run5.jtl,35,18089,7494,0,24.942,300.45706,1.585669,1.0,3.0,4.0,5.0,5,0,0.0
+A,Direct Nginx,Nginx: 3.0 CPU,3.0,480,1,results/raw_vfinal2/caseA_480rps/run1.jtl,35,28898,11995,0,24.943,480.896444,1.741392,2.0,3.0,4.0,4.0,7,0,0.0
+A,Direct Nginx,Nginx: 3.0 CPU,3.0,480,2,results/raw_vfinal2/caseA_480rps/run2.jtl,35,28897,11995,0,24.939,480.973576,1.603418,2.0,3.0,3.0,4.006,6,0,0.0
+A,Direct Nginx,Nginx: 3.0 CPU,3.0,480,3,results/raw_vfinal2/caseA_480rps/run3.jtl,35,28899,11998,0,24.942,481.036004,1.924987,2.0,4.0,5.0,6.0,8,0,0.0
+A,Direct Nginx,Nginx: 3.0 CPU,3.0,480,4,results/raw_vfinal2/caseA_480rps/run4.jtl,35,28900,11997,0,24.944,480.957344,1.691256,2.0,3.0,4.0,4.0,6,0,0.0
+A,Direct Nginx,Nginx: 3.0 CPU,3.0,480,5,results/raw_vfinal2/caseA_480rps/run5.jtl,35,28899,11988,0,24.925,480.962889,1.741074,2.0,3.0,4.0,5.0,8,0,0.0
+A,Direct Nginx,Nginx: 3.0 CPU,3.0,840,1,results/raw_vfinal2/caseA_840rps/run1.jtl,35,50437,20958,0,24.939,840.370504,2.374988,2.0,5.0,6.0,8.0,15,0,0.0
+A,Direct Nginx,Nginx: 3.0 CPU,3.0,840,2,results/raw_vfinal2/caseA_840rps/run2.jtl,35,50436,20957,0,24.938,840.364103,2.27232,2.0,4.0,6.0,7.0,17,0,0.0
+A,Direct Nginx,Nginx: 3.0 CPU,3.0,840,3,results/raw_vfinal2/caseA_840rps/run3.jtl,35,50436,20941,0,24.926,840.126775,2.531589,2.0,5.0,9.0,10.0,14,0,0.0
+A,Direct Nginx,Nginx: 3.0 CPU,3.0,840,4,results/raw_vfinal2/caseA_840rps/run4.jtl,35,50419,20943,0,24.927,840.173306,2.286349,2.0,5.0,8.0,9.0,15,0,0.0
+A,Direct Nginx,Nginx: 3.0 CPU,3.0,840,5,results/raw_vfinal2/caseA_840rps/run5.jtl,35,50416,20943,0,24.924,840.274434,1.95249,2.0,4.0,5.0,5.0,10,0,0.0
+B,HAProxy + one Nginx backend,HAProxy: 1.0 CPU; Nginx: 2.0 CPU,3.0,300,1,results/raw_vfinal2/caseB_300rps/run1.jtl,35,18077,7489,0,24.936,300.328842,5.554013,2.0,3.0,206.0,431.0,437,0,0.0
+B,HAProxy + one Nginx backend,HAProxy: 1.0 CPU; Nginx: 2.0 CPU,3.0,300,2,results/raw_vfinal2/caseB_300rps/run2.jtl,35,18083,7488,0,24.922,300.457427,2.698584,1.0,3.0,75.0,109.026,131,0,0.0
+B,HAProxy + one Nginx backend,HAProxy: 1.0 CPU; Nginx: 2.0 CPU,3.0,300,3,results/raw_vfinal2/caseB_300rps/run3.jtl,35,18084,7492,0,24.998,299.703976,2.838361,1.0,3.0,77.0,101.509,124,0,0.0
+B,HAProxy + one Nginx backend,HAProxy: 1.0 CPU; Nginx: 2.0 CPU,3.0,300,4,results/raw_vfinal2/caseB_300rps/run4.jtl,35,18080,7496,0,24.947,300.477011,2.644477,2.0,3.0,59.0,106.515,123,0,0.0
+B,HAProxy + one Nginx backend,HAProxy: 1.0 CPU; Nginx: 2.0 CPU,3.0,300,5,results/raw_vfinal2/caseB_300rps/run5.jtl,35,18081,7489,0,24.985,299.739844,2.463213,1.0,2.0,69.0,99.512,130,0,0.0
+B,HAProxy + one Nginx backend,HAProxy: 1.0 CPU; Nginx: 2.0 CPU,3.0,480,1,results/raw_vfinal2/caseB_480rps/run1.jtl,35,28887,11995,0,24.943,480.896444,2.757982,2.0,3.0,64.06,104.018,135,0,0.0
+B,HAProxy + one Nginx backend,HAProxy: 1.0 CPU; Nginx: 2.0 CPU,3.0,480,2,results/raw_vfinal2/caseB_480rps/run2.jtl,35,28873,11989,0,24.955,480.424765,2.878555,2.0,4.0,69.12,97.012,121,0,0.0
+B,HAProxy + one Nginx backend,HAProxy: 1.0 CPU; Nginx: 2.0 CPU,3.0,480,3,results/raw_vfinal2/caseB_480rps/run3.jtl,35,28866,11991,0,24.929,481.006057,3.174714,2.0,4.0,79.0,123.01,136,0,0.0
+B,HAProxy + one Nginx backend,HAProxy: 1.0 CPU; Nginx: 2.0 CPU,3.0,480,4,results/raw_vfinal2/caseB_480rps/run4.jtl,35,28865,11988,0,24.949,480.50022,2.567067,2.0,3.0,63.0,101.039,132,0,0.0
+B,HAProxy + one Nginx backend,HAProxy: 1.0 CPU; Nginx: 2.0 CPU,3.0,480,5,results/raw_vfinal2/caseB_480rps/run5.jtl,35,28861,11988,0,24.985,479.807885,2.99633,2.0,6.0,46.43,97.013,129,0,0.0
+B,HAProxy + one Nginx backend,HAProxy: 1.0 CPU; Nginx: 2.0 CPU,3.0,840,1,results/raw_vfinal2/caseB_840rps/run1.jtl,35,50356,20959,0,25.002,838.292937,3.265041,2.0,6.0,60.0,89.0,122,0,0.0
+B,HAProxy + one Nginx backend,HAProxy: 1.0 CPU; Nginx: 2.0 CPU,3.0,840,2,results/raw_vfinal2/caseB_840rps/run2.jtl,35,50358,20960,0,24.943,840.31592,3.461116,2.0,7.0,39.28,92.041,126,0,0.0
+B,HAProxy + one Nginx backend,HAProxy: 1.0 CPU; Nginx: 2.0 CPU,3.0,840,3,results/raw_vfinal2/caseB_840rps/run3.jtl,35,50325,20944,0,24.927,840.213423,3.246992,2.0,6.0,49.0,87.057,108,0,0.0
+B,HAProxy + one Nginx backend,HAProxy: 1.0 CPU; Nginx: 2.0 CPU,3.0,840,4,results/raw_vfinal2/caseB_840rps/run4.jtl,35,50316,20952,0,24.934,840.298388,3.423778,2.0,5.0,60.0,93.0,133,0,0.0
+B,HAProxy + one Nginx backend,HAProxy: 1.0 CPU; Nginx: 2.0 CPU,3.0,840,5,results/raw_vfinal2/caseB_840rps/run5.jtl,35,50327,20962,0,24.938,840.5646,3.34491,2.0,6.0,58.0,92.0,132,0,0.0
+C,HAProxy + two Nginx backends,HAProxy: 1.0 CPU; Nginx: 1.0 + 1.0 CPU,3.0,300,1,results/raw_vfinal2/caseC_300rps/run1.jtl,35,18081,7492,0,24.962,300.136207,3.040176,1.0,2.0,87.0,123.0,134,0,0.0
+C,HAProxy + two Nginx backends,HAProxy: 1.0 CPU; Nginx: 1.0 + 1.0 CPU,3.0,300,2,results/raw_vfinal2/caseC_300rps/run2.jtl,35,18084,7493,0,24.935,300.501303,2.84252,2.0,3.0,81.0,117.508,124,0,0.0
+C,HAProxy + two Nginx backends,HAProxy: 1.0 CPU; Nginx: 1.0 + 1.0 CPU,3.0,300,3,results/raw_vfinal2/caseC_300rps/run3.jtl,35,18085,7494,0,24.943,300.445015,2.619963,1.0,3.0,72.0,116.014,131,0,0.0
+C,HAProxy + two Nginx backends,HAProxy: 1.0 CPU; Nginx: 1.0 + 1.0 CPU,3.0,300,4,results/raw_vfinal2/caseC_300rps/run4.jtl,35,18069,7495,0,24.941,300.509202,3.049366,2.0,3.0,78.0,127.0,138,0,0.0
+C,HAProxy + two Nginx backends,HAProxy: 1.0 CPU; Nginx: 1.0 + 1.0 CPU,3.0,300,5,results/raw_vfinal2/caseC_300rps/run5.jtl,35,18084,7493,0,24.937,300.477203,2.956626,1.0,2.0,85.0,121.508,130,0,0.0
+C,HAProxy + two Nginx backends,HAProxy: 1.0 CPU; Nginx: 1.0 + 1.0 CPU,3.0,480,1,results/raw_vfinal2/caseC_480rps/run1.jtl,35,28847,11984,0,24.923,480.84099,2.611816,1.0,3.0,72.0,106.017,133,0,0.0
+C,HAProxy + two Nginx backends,HAProxy: 1.0 CPU; Nginx: 1.0 + 1.0 CPU,3.0,480,2,results/raw_vfinal2/caseC_480rps/run2.jtl,35,28864,11995,0,24.942,480.915724,2.881117,2.0,3.0,78.0,115.0,135,0,0.0
+C,HAProxy + two Nginx backends,HAProxy: 1.0 CPU; Nginx: 1.0 + 1.0 CPU,3.0,480,3,results/raw_vfinal2/caseC_480rps/run3.jtl,35,28846,11987,0,24.924,480.942064,3.048135,2.0,3.0,78.0,113.0,136,0,0.0
+C,HAProxy + two Nginx backends,HAProxy: 1.0 CPU; Nginx: 1.0 + 1.0 CPU,3.0,480,4,results/raw_vfinal2/caseC_480rps/run4.jtl,35,28843,11991,0,24.935,480.890315,2.814361,2.0,3.0,74.0,116.01,133,0,0.0
+C,HAProxy + two Nginx backends,HAProxy: 1.0 CPU; Nginx: 1.0 + 1.0 CPU,3.0,480,5,results/raw_vfinal2/caseC_480rps/run5.jtl,35,28856,11988,0,24.985,479.807885,3.220304,2.0,4.0,79.0,121.0,136,0,0.0
+C,HAProxy + two Nginx backends,HAProxy: 1.0 CPU; Nginx: 1.0 + 1.0 CPU,3.0,840,1,results/raw_vfinal2/caseC_840rps/run1.jtl,35,50323,20964,0,24.948,840.30784,4.129508,2.0,8.0,70.0,99.037,124,0,0.0
+C,HAProxy + two Nginx backends,HAProxy: 1.0 CPU; Nginx: 1.0 + 1.0 CPU,3.0,840,2,results/raw_vfinal2/caseC_840rps/run2.jtl,35,50309,20956,0,24.942,840.189239,3.606413,2.0,6.0,71.0,95.0,123,0,0.0
+C,HAProxy + two Nginx backends,HAProxy: 1.0 CPU; Nginx: 1.0 + 1.0 CPU,3.0,840,3,results/raw_vfinal2/caseC_840rps/run3.jtl,35,50331,20961,0,25.02,837.769784,3.108535,2.0,4.0,65.4,94.08,137,0,0.0
+C,HAProxy + two Nginx backends,HAProxy: 1.0 CPU; Nginx: 1.0 + 1.0 CPU,3.0,840,4,results/raw_vfinal2/caseC_840rps/run4.jtl,35,50329,20966,0,24.944,840.522771,3.311314,2.0,5.0,61.0,97.035,125,0,0.0
+C,HAProxy + two Nginx backends,HAProxy: 1.0 CPU; Nginx: 1.0 + 1.0 CPU,3.0,840,5,results/raw_vfinal2/caseC_840rps/run5.jtl,35,50328,20961,0,24.945,840.288635,3.055389,2.0,4.0,64.0,98.0,125,0,0.0

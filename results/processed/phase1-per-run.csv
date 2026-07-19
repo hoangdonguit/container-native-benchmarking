@@ -1,0 +1,10 @@
+mode_id,mode,configured_rps,run,path,warmup_seconds,total_rows,analyzed_rows,malformed_rows,duration_seconds,achieved_rps,mean_ms,p50_ms,p95_ms,p99_ms,p999_ms,max_ms,error_count,error_rate_percent
+bare-metal,Bare-metal Nginx,20000,1,results/raw/results_case1c_20krps_run1.jtl,35,2394755,1699219,0,84.962,19999.752831,0.147015,0.0,1.0,1.0,1.0,7,0,0.0
+bare-metal,Bare-metal Nginx,20000,2,results/raw/results_case1c_20krps_run2.jtl,35,2395417,1699119,0,84.957,19999.752816,0.147614,0.0,1.0,1.0,1.0,7,0,0.0
+bare-metal,Bare-metal Nginx,20000,3,results/raw/results_case1c_20krps_run3.jtl,35,2394859,1699469,0,84.977,19999.16448,0.157384,0.0,1.0,1.0,1.0,5,0,0.0
+docker-host,Docker host networking,20000,1,results/raw/results_case2c_20krps_run1.jtl,35,2394412,1699189,0,84.96,19999.870527,0.159871,0.0,1.0,1.0,2.0,6,0,0.0
+docker-host,Docker host networking,20000,2,results/raw/results_case2c_20krps_run2.jtl,35,2394497,1699262,0,84.965,19999.552757,0.1539,0.0,1.0,1.0,2.0,4,0,0.0
+docker-host,Docker host networking,20000,3,results/raw/results_case2c_20krps_run3.jtl,35,2394892,1699186,0,84.96,19999.835217,0.168595,0.0,1.0,1.0,2.0,5,0,0.0
+docker-bridge,Docker bridge networking,20000,1,results/raw/results_case3c_20krps_run1.jtl,35,2394824,1699300,0,84.966,19999.764612,0.164336,0.0,1.0,1.0,2.0,6,0,0.0
+docker-bridge,Docker bridge networking,20000,2,results/raw/results_case3c_20krps_run2.jtl,35,2394987,1699328,0,84.967,19999.858769,0.166409,0.0,1.0,1.0,2.0,6,0,0.0
+docker-bridge,Docker bridge networking,20000,3,results/raw/results_case3c_20krps_run3.jtl,35,2395644,1699330,0,84.967,19999.882307,0.155278,0.0,1.0,1.0,2.0,4,0,0.0

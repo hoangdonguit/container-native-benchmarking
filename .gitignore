@@ -18,3 +18,36 @@ results/raw/*.log
 # Bỏ qua các file nén backup được tạo trong quá trình test
 *.tar.gz
 *.zip
+# BEGIN CANONICAL BENCHMARK DATA POLICY
+
+# Local forensic and restructuring records
+.local-audit/
+
+# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Large raw benchmark artifacts
+*.jtl
+*.log
+
+# Legacy/local raw-data trees
+results/raw/
+results/raw_vfinal2/
+results/archive_jmeter_limit/
+
+# Generated temporary analysis files
+results/tmp/
+results/work/
+
+# Keep published processed outputs and figures
+!results/processed/
+!results/processed/**
+!results/figures/
+!results/figures/**
+
+# END CANONICAL BENCHMARK DATA POLICY
+
+# Local path to externally stored raw benchmark data
+.benchmark-data-root

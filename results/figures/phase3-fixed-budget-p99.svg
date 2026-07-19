@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480.00" y="31.00" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#111827">Experiment 3 — P99 Latency Under an Equal CPU Quota</text>
+<text x="480.00" y="55.00" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#4b5563">Median P99 across five runs; no HTTP errors</text>
+<line x1="100" y1="450.00" x2="915" y2="450.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="88.00" y="455.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#4b5563">0.0</text>
+<line x1="100" y1="375.00" x2="915" y2="375.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="88.00" y="380.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#4b5563">20.0</text>
+<line x1="100" y1="300.00" x2="915" y2="300.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="88.00" y="305.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#4b5563">40.0</text>
+<line x1="100" y1="225.00" x2="915" y2="225.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="88.00" y="230.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#4b5563">60.0</text>
+<line x1="100" y1="150.00" x2="915" y2="150.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="88.00" y="155.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#4b5563">80.0</text>
+<line x1="100" y1="75.00" x2="915" y2="75.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="88.00" y="80.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#4b5563">100.0</text>
+<line x1="100" y1="75" x2="100" y2="450" stroke="#111827" stroke-width="1.5"/>
+<text x="25" y="262.50" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#374151" transform="rotate(-90 25 262.50)">P99 latency (ms)</text>
+<line x1="100" y1="450" x2="915" y2="450" stroke="#111827" stroke-width="1.5"/>
+<line x1="100.00" y1="450" x2="100.00" y2="456" stroke="#111827"/>
+<text x="100.00" y="477.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#111827">300 RPS</text>
+<line x1="371.67" y1="450" x2="371.67" y2="456" stroke="#111827"/>
+<text x="371.67" y="477.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#111827">480 RPS</text>
+<line x1="915.00" y1="450" x2="915.00" y2="456" stroke="#111827"/>
+<text x="915.00" y="477.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#111827">840 RPS</text>
+<polyline points="100.00,435.00 371.67,435.00 915.00,427.50" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="100.00" cy="435.00" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+<circle cx="371.67" cy="435.00" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+<circle cx="915.00" cy="427.50" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+<line x1="100" y1="515" x2="128" y2="515" stroke="#2563eb" stroke-width="4"/>
+<text x="138.00" y="520.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" text-anchor="start" fill="#111827">Case A: Direct Nginx</text>
+<polyline points="100.00,168.75 371.67,209.77 915.00,232.50" fill="none" stroke="#dc2626" stroke-width="3"/>
+<circle cx="100.00" cy="168.75" r="5" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<circle cx="371.67" cy="209.77" r="5" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<circle cx="915.00" cy="232.50" r="5" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<line x1="360" y1="515" x2="388" y2="515" stroke="#dc2626" stroke-width="4"/>
+<text x="398.00" y="520.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" text-anchor="start" fill="#111827">Case B: HAProxy + one Nginx backend</text>
+<polyline points="100.00,146.25 371.67,157.50 915.00,204.75" fill="none" stroke="#059669" stroke-width="3"/>
+<circle cx="100.00" cy="146.25" r="5" fill="#ffffff" stroke="#059669" stroke-width="3"/>
+<circle cx="371.67" cy="157.50" r="5" fill="#ffffff" stroke="#059669" stroke-width="3"/>
+<circle cx="915.00" cy="204.75" r="5" fill="#ffffff" stroke="#059669" stroke-width="3"/>
+<line x1="620" y1="515" x2="648" y2="515" stroke="#059669" stroke-width="4"/>
+<text x="658.00" y="520.00" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" text-anchor="start" fill="#111827">Case C: HAProxy + two Nginx backends</text>
+</svg>

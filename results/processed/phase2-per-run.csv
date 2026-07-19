@@ -1,0 +1,19 @@
+scenario,algorithm,condition,run,path,duration_seconds,sender_mbps,receiver_mbps,retransmits,mean_rtt_ms
+cubic-clean,CUBIC,clean,1,data/phase2-iperf/cubic-clean-run1.json,60.005911,941.91929,941.371221,0,3.3665
+cubic-clean,CUBIC,clean,2,data/phase2-iperf/cubic-clean-run2.json,60.005235,942.246999,941.43425,0,3.563
+cubic-clean,CUBIC,clean,3,data/phase2-iperf/cubic-clean-run3.json,60.005076,942.166732,941.436745,0,3.5065
+cubic-loss-1pct,CUBIC,1% packet loss,1,data/phase2-iperf/cubic-loss-1pct-run1.json,60.002639,941.206133,940.810912,50226,1.731
+cubic-loss-1pct,CUBIC,1% packet loss,2,data/phase2-iperf/cubic-loss-1pct-run2.json,60.00432,941.69798,941.221431,48779,1.74
+cubic-loss-1pct,CUBIC,1% packet loss,3,data/phase2-iperf/cubic-loss-1pct-run3.json,60.00168,941.593141,941.227892,49226,1.666
+bbr-clean,BBR,clean,1,data/phase2-iperf/bbr-clean-run1.json,60.004293,940.5869,940.190829,0,2.297
+bbr-clean,BBR,clean,2,data/phase2-iperf/bbr-clean-run2.json,60.003669,940.312975,939.903528,0,2.295
+bbr-clean,BBR,clean,3,data/phase2-iperf/bbr-clean-run3.json,60.004528,940.615158,940.187146,0,2.292
+bbr-loss-1pct,BBR,1% packet loss,1,data/phase2-iperf/bbr-loss-1pct-run1.json,60.001178,930.583934,930.173507,47968,2.1995
+bbr-loss-1pct,BBR,1% packet loss,2,data/phase2-iperf/bbr-loss-1pct-run2.json,60.000918,929.851238,929.51345,48516,2.163
+bbr-loss-1pct,BBR,1% packet loss,3,data/phase2-iperf/bbr-loss-1pct-run3.json,60.001445,929.502854,929.103341,49056,2.183
+cubic-delay50ms-loss2pct,CUBIC,50 ms delay + 2% packet loss,1,data/phase2-iperf/cubic-delay50ms-loss2pct-run1.json,60.051838,5.452399,5.185971,510,53.333
+cubic-delay50ms-loss2pct,CUBIC,50 ms delay + 2% packet loss,2,data/phase2-iperf/cubic-delay50ms-loss2pct-run2.json,60.052108,5.749524,5.273253,542,53.4485
+cubic-delay50ms-loss2pct,CUBIC,50 ms delay + 2% packet loss,3,data/phase2-iperf/cubic-delay50ms-loss2pct-run3.json,60.052197,4.753384,4.522419,513,53.7105
+bbr-delay50ms-loss2pct,BBR,50 ms delay + 2% packet loss,1,data/phase2-iperf/bbr-delay50ms-loss2pct-run1.json,60.054404,527.025792,525.698768,56090,55.876
+bbr-delay50ms-loss2pct,BBR,50 ms delay + 2% packet loss,2,data/phase2-iperf/bbr-delay50ms-loss2pct-run2.json,60.050965,202.579221,201.714493,20810,50.7935
+bbr-delay50ms-loss2pct,BBR,50 ms delay + 2% packet loss,3,data/phase2-iperf/bbr-delay50ms-loss2pct-run3.json,60.051602,591.25766,590.364843,62272,57.482
