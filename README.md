@@ -1,5 +1,7 @@
 # Container Performance and Benchmark Validity Lab
 
+[![Benchmark Evidence Validation](https://github.com/hoangdonguit/container-native-benchmarking/actions/workflows/quality.yml/badge.svg)](https://github.com/hoangdonguit/container-native-benchmarking/actions/workflows/quality.yml)
+
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Docker-Engine-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker">
@@ -13,7 +15,7 @@ A bare-metal performance lab for studying container-network overhead, TCP
 congestion control, reverse-proxy cost, fixed-budget scale-out, and benchmark
 validity.
 
-The repository is a standardized and CV-facing reconstruction of the academic
+The repository is a standardized, evidence-focused reconstruction of the academic
 project:
 
 > **Evaluating Network Performance and Virtualization Cost in
@@ -23,7 +25,7 @@ project:
 ## Key findings
 
 | Experiment | Repeated runs | Main finding |
-|---|---:|---|
+| :--- | :---: | :--- |
 | Container network stack | 3 per mode | Docker bridge added an aggregate mean-latency difference of approximately `0.0113 ms` compared with bare metal; P99 remained `1 ms` at JMeter resolution. |
 | CUBIC versus BBR | 3 per condition | Under `50 ms` delay and `2%` packet loss, CUBIC averaged `4.99 Mbps`, while BBR averaged `439.26 Mbps`; BBR also showed substantial run-to-run variability. |
 | Fixed-budget proxy scale-out | 5 per architecture/load | HAProxy increased P99 latency for this workload, and splitting the same backend CPU quota across two Nginx instances did not consistently improve performance. |
@@ -46,7 +48,7 @@ It demonstrates a complete performance-engineering workflow:
 ## Team
 
 | Member | Role |
-|---|---|
+| :--- | :--- |
 | **Hoàng Xuân Đồng** — 23520297 | Server setup, system monitoring, data analysis, result reconstruction, and repository standardization |
 | **Trần Hải Đăng** — 23520237 | Client-side load generation and network emulation |
 | **ThS. Đặng Lê Bảo Chương** | Academic supervisor |
@@ -77,9 +79,9 @@ interference but does not eliminate the observer effect.
 
 ---
 
-# Experiment 1 — Container network-stack overhead
+## Experiment 1 — Container network-stack overhead
 
-## Design
+### Design
 
 Three Nginx deployment modes were evaluated at a configured target of
 approximately `20,000 RPS`:
@@ -91,10 +93,10 @@ approximately `20,000 RPS`:
 Each mode was executed three times. The first 35 seconds of each JMeter run
 were excluded.
 
-## Results
+### Results
 
 | Deployment mode | Runs | Mean achieved RPS | Mean latency | Median P99 | HTTP error rate |
-|---|---:|---:|---:|---:|---:|
+| :--- | :---: | :---: | :---: | :---: | :---: |
 | Bare-metal Nginx | 3 | 19,999.56 | 0.1507 ms | 1.00 ms | 0% |
 | Docker host networking | 3 | 19,999.75 | 0.1608 ms | 1.00 ms | 0% |
 | Docker bridge networking | 3 | 19,999.84 | 0.1620 ms | 1.00 ms | 0% |
@@ -115,9 +117,9 @@ direct microsecond-resolution timestamp measurements.
 
 ---
 
-# Experiment 2 — TCP congestion control under impairment
+## Experiment 2 — TCP congestion control under impairment
 
-## Design
+### Design
 
 TCP CUBIC and BBR were tested under three network conditions:
 
@@ -128,14 +130,14 @@ TCP CUBIC and BBR were tested under three network conditions:
 Each scenario contains three iperf3 runs. Receiver throughput is the primary
 reported metric.
 
-## Results
+### Results
 
 | Algorithm | Network condition | Runs | Mean receiver throughput | Median | Standard deviation | Range |
-|---|---|---:|---:|---:|---:|---:|
-| CUBIC | Clean | 3 | 941.41 Mbps | 941.43 Mbps | 0.04 Mbps | See processed CSV |
-| BBR | Clean | 3 | 940.09 Mbps | 940.19 Mbps | 0.16 Mbps | See processed CSV |
-| CUBIC | 1% loss | 3 | 941.09 Mbps | 941.22 Mbps | 0.24 Mbps | See processed CSV |
-| BBR | 1% loss | 3 | 929.60 Mbps | 929.51 Mbps | 0.54 Mbps | See processed CSV |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| CUBIC | Clean | 3 | 941.41 Mbps | 941.43 Mbps | 0.04 Mbps | 941.37–941.44 Mbps |
+| BBR | Clean | 3 | 940.09 Mbps | 940.19 Mbps | 0.16 Mbps | 939.90–940.19 Mbps |
+| CUBIC | 1% loss | 3 | 941.09 Mbps | 941.22 Mbps | 0.24 Mbps | 940.81–941.23 Mbps |
+| BBR | 1% loss | 3 | 929.60 Mbps | 929.51 Mbps | 0.54 Mbps | 929.10–930.17 Mbps |
 | CUBIC | 50 ms delay + 2% loss | 3 | 4.99 Mbps | 5.19 Mbps | 0.41 Mbps | 4.52–5.27 Mbps |
 | BBR | 50 ms delay + 2% loss | 3 | 439.26 Mbps | 525.70 Mbps | 208.25 Mbps | 201.71–590.36 Mbps |
 
@@ -156,14 +158,14 @@ The complete 18 iperf3 JSON files are committed under
 
 ---
 
-# Experiment 3 — Reverse-proxy overhead under an equal CPU quota
+## Experiment 3 — Reverse-proxy overhead under an equal CPU quota
 
-## Design
+### Design
 
 Every architecture received a total cgroup CPU quota of `3.0 CPU`:
 
 | Case | Architecture | CPU quota |
-|---|---|---:|
+| :---: | :--- | :--- |
 | A | Direct Nginx | Nginx: 3.0 |
 | B | HAProxy with one backend | HAProxy: 1.0; Nginx: 2.0 |
 | C | HAProxy with two backends | HAProxy: 1.0; Nginx: 1.0 + 1.0 |
@@ -172,12 +174,12 @@ The canonical campaign used a 75 KiB static response at configured loads of
 `300`, `480`, and `840 RPS`. Each architecture/load combination was repeated
 five times.
 
-## Results
+### Results
 
 The table reports the median P99 across five runs.
 
 | Configured load | Case A: direct Nginx | Case B: proxy + one backend | Case C: proxy + two backends |
-|---:|---:|---:|---:|
+| :---: | :---: | :---: | :---: |
 | 300 RPS | 4.00 ms | 75.00 ms | 81.00 ms |
 | 480 RPS | 4.00 ms | 64.06 ms | 78.00 ms |
 | 840 RPS | 6.00 ms | 58.00 ms | 65.40 ms |
@@ -207,7 +209,7 @@ allocated core.
 
 ---
 
-# Benchmark-validity case study
+## Benchmark-validity case study
 
 The original project attempted to find a saturation knee by increasing JMeter
 virtual users. A later forensic audit found that the test plan contained a
@@ -217,10 +219,10 @@ default throughput limit of:
 300,000 requests/minute = 5,000 requests/second
 ```
 
-## Observed throughput
+### Observed throughput
 
 | Virtual users | Legacy case 11 | Legacy case 12 |
-|---:|---:|---:|
+| :---: | :---: | :---: |
 | 50 | 2,417.24 RPS | 2,358.90 RPS |
 | 100 | 4,822.93 RPS | 4,695.18 RPS |
 | 200 | 4,998.26 RPS | 4,998.26 RPS |
@@ -243,7 +245,7 @@ It is retained as a methodology lesson:
 
 ---
 
-# Repository structure
+## Repository structure
 
 ```text
 .
@@ -269,7 +271,7 @@ It is retained as a methodology lesson:
 └── README.md
 ```
 
-# Validate the public repository
+## Validate the public repository
 
 The public repository does not require third-party Python packages.
 
@@ -291,7 +293,7 @@ Validate the portable Phase 3 Compose files when Docker Compose is available:
 make compose-config
 ```
 
-# Full raw-data regeneration
+## Full raw-data regeneration
 
 Large JMeter JTL and execution-log files are intentionally stored outside Git.
 The complete original dataset is approximately 10 GiB.
@@ -320,7 +322,7 @@ See:
 - [Limitations](docs/limitations.md)
 - [Processed results](results/README.md)
 
-# Evidence policy
+## Evidence policy
 
 The public repository contains:
 

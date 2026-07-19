@@ -6,7 +6,7 @@ canonical benchmark datasets.
 ## Files
 
 | File | Description |
-|---|---|
+| :--- | :--- |
 | `phase1-per-run.csv` | Per-run JMeter metrics for the three network modes |
 | `phase1-summary.csv` | Three-run aggregate statistics for each network mode |
 | `phase2-per-run.csv` | Per-run iperf3 metrics for all TCP scenarios |
@@ -37,7 +37,7 @@ runs are available.
 ## Phase 1 summary
 
 | Mode | Runs | Mean RPS | Mean latency | Median P99 |
-|---|---:|---:|---:|---:|
+| :--- | :---: | :---: | :---: | :---: |
 | Bare-metal Nginx | 3 | 19,999.56 | 0.1507 ms | 1.00 ms |
 | Docker host networking | 3 | 19,999.75 | 0.1608 ms | 1.00 ms |
 | Docker bridge networking | 3 | 19,999.84 | 0.1620 ms | 1.00 ms |
@@ -48,7 +48,7 @@ aggregate mean difference, not a direct microsecond-resolution measurement.
 ## Phase 2 summary
 
 | Scenario | Mean receiver Mbps | Median | SD | CV |
-|---|---:|---:|---:|---:|
+| :--- | :---: | :---: | :---: | :---: |
 | CUBIC clean | 941.41 | 941.43 | 0.04 | 0.00% |
 | BBR clean | 940.09 | 940.19 | 0.16 | 0.02% |
 | CUBIC, 1% loss | 941.09 | 941.22 | 0.24 | 0.03% |
@@ -64,7 +64,7 @@ highly variable across runs.
 Median P99 across five runs:
 
 | Load | Direct Nginx | HAProxy + one backend | HAProxy + two backends |
-|---:|---:|---:|---:|
+| :---: | :---: | :---: | :---: |
 | 300 RPS | 4.00 ms | 75.00 ms | 81.00 ms |
 | 480 RPS | 4.00 ms | 64.06 ms | 78.00 ms |
 | 840 RPS | 6.00 ms | 58.00 ms | 65.40 ms |

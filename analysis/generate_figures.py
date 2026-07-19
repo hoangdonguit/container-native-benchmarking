@@ -125,6 +125,23 @@ def nice_max(value: float) -> float:
     return 10 * magnitude
 
 
+
+def format_axis_tick(
+    value: float,
+    step: float,
+) -> str:
+    """Format axis ticks without collapsing distinct values."""
+    if step < 0.1:
+        return f"{value:.2f}"
+
+    if step < 1:
+        return f"{value:.1f}"
+
+    if abs(value) >= 1000:
+        return f"{value:,.0f}"
+
+    return f"{value:.0f}"
+
 def add_y_axis(
     parts: list[str],
     *,
@@ -132,8 +149,10 @@ def add_y_axis(
     label: str,
     ticks: int = 5,
 ) -> None:
+    tick_step = y_max / ticks
+
     for index in range(ticks + 1):
-        value = y_max * index / ticks
+        value = tick_step * index
         y = TOP + PLOT_HEIGHT * (
             1 - index / ticks
         )
@@ -150,7 +169,10 @@ def add_y_axis(
             text(
                 LEFT - 12,
                 y + 5,
-                f"{value:.1f}",
+                format_axis_tick(
+                    value,
+                    tick_step,
+                ),
                 size=12,
                 anchor="end",
                 fill="#4b5563",

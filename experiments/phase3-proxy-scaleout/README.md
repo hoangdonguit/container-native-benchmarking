@@ -9,7 +9,7 @@ total CPU quota.
 ## Canonical architectures
 
 | ID | Architecture | CPU quota allocation | Total quota |
-|---|---|---:|---:|
+| :---: | :--- | :--- | :---: |
 | A | Direct Nginx | Nginx: 3.0 CPU | 3.0 CPU |
 | B | HAProxy with one Nginx backend | HAProxy: 1.0; Nginx: 2.0 | 3.0 CPU |
 | C | HAProxy with two Nginx backends | HAProxy: 1.0; Nginx: 1.0 + 1.0 | 3.0 CPU |
@@ -28,7 +28,7 @@ architectures.
 ## Canonical result
 
 | Load | Case A P99 median | Case B P99 median | Case C P99 median |
-|---:|---:|---:|---:|
+| :---: | :---: | :---: | :---: |
 | 300 RPS | 4.00 ms | 75.00 ms | 81.00 ms |
 | 480 RPS | 4.00 ms | 64.06 ms | 78.00 ms |
 | 840 RPS | 6.00 ms | 58.00 ms | 65.40 ms |

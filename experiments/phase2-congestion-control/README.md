@@ -8,7 +8,7 @@ network degradation introduced with Linux Traffic Control and NetEm.
 ## Canonical scenarios
 
 | Scenario | Delay | Packet loss | Repetitions |
-|---|---:|---:|---:|
+| :--- | :---: | :---: | :---: |
 | CUBIC clean | none | none | 3 |
 | BBR clean | none | none | 3 |
 | CUBIC loss | none | 1% | 3 |

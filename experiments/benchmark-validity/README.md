@@ -10,13 +10,13 @@ increasing JMeter virtual users.
 The JMeter test plan used a default throughput value of 300,000 requests per
 minute, equivalent to 5,000 requests per second.
 
-As virtual users increased, achieved throughput approached this configured
-ceiling instead of continuing to increase:
+Using the canonical 35-second warm-up exclusion, achieved throughput
+approached the configured ceiling instead of continuing to increase:
 
-- 50 virtual users: approximately 2.2K requests per second
-- 100 virtual users: approximately 4.3K–4.4K requests per second
-- 200 virtual users: approximately 4.7K requests per second
-- 500 virtual users: approximately 4.88K requests per second
+- 50 virtual users: approximately 2.36K–2.42K requests per second
+- 100 virtual users: approximately 4.70K–4.82K requests per second
+- 200 virtual users: approximately 5.00K requests per second
+- 500 virtual users: approximately 5.00K requests per second
 
 ## Verdict
 
