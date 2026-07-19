@@ -1,0 +1,9 @@
+legacy_case_id,virtual_users,configured_limit_rps,limit_utilization_percent,classification,path,warmup_seconds,total_rows,analyzed_rows,malformed_rows,duration_seconds,achieved_rps,mean_ms,p50_ms,p95_ms,p99_ms,p999_ms,max_ms,error_count,error_rate_percent
+11,50,5000,48.344755,invalidated-load-generator-ceiling,results/archive_jmeter_limit/results_case11_vu50.jtl,35,272099,205296,0,84.93,2417.237725,20.614922,21.0,21.0,22.0,25.0,44,0,0.0
+11,100,5000,96.458593,invalidated-load-generator-ceiling,results/archive_jmeter_limit/results_case11_vu100.jtl,35,532106,409650,0,84.938,4822.929666,20.670856,21.0,21.0,22.0,30.265,45,0,0.0
+11,200,5000,99.965164,invalidated-load-generator-ceiling,results/archive_jmeter_limit/results_case11_vu200.jtl,35,561981,424702,0,84.97,4998.258209,20.203093,20.0,21.0,21.0,24.0,42,0,0.0
+11,500,5000,99.968009,invalidated-load-generator-ceiling,results/archive_jmeter_limit/results_case11_vu500.jtl,35,585481,424989,0,85.025,4998.40047,20.208723,20.0,21.0,21.0,40.0,44,0,0.0
+12,50,5000,47.17802,invalidated-load-generator-ceiling,results/archive_jmeter_limit/results_case12_vu50.jtl,35,265575,200391,0,84.951,2358.901014,21.097125,21.0,22.0,23.0,24.0,44,0,0.0
+12,100,5000,93.903573,invalidated-load-generator-ceiling,results/archive_jmeter_limit/results_case12_vu100.jtl,35,517300,398785,0,84.935,4695.178666,21.210708,21.0,22.0,23.0,24.0,45,0,0.0
+12,200,5000,99.965167,invalidated-load-generator-ceiling,results/archive_jmeter_limit/results_case12_vu200.jtl,35,560230,424737,0,84.977,4998.258352,20.257917,20.0,21.0,21.0,23.0,42,0,0.0
+12,500,5000,99.973653,invalidated-load-generator-ceiling,results/archive_jmeter_limit/results_case12_vu500.jtl,35,585341,424983,0,85.019,4998.682647,20.264135,20.0,21.0,21.0,40.0,46,0,0.0

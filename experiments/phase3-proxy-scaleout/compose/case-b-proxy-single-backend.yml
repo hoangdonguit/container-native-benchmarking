@@ -1,0 +1,44 @@
+version: "2.4"
+
+
+services:
+  haproxy:
+    image: haproxy:lts-alpine
+    container_name: benchmark-phase3-b-haproxy
+    restart: "no"
+    init: true
+    cpus: 1.0
+    mem_limit: 256m
+    ports:
+      - "8080:80"
+    volumes:
+      - ../haproxy/case-b-single-backend.cfg:/usr/local/etc/haproxy/haproxy.cfg:ro
+    depends_on:
+      nginx1:
+        condition: service_healthy
+    networks:
+      - benchmark
+
+  nginx1:
+    image: nginx:alpine
+    container_name: benchmark-phase3-b-nginx1
+    restart: "no"
+    init: true
+    cpus: 2.0
+    mem_limit: 512m
+    volumes:
+      - ../nginx/nginx-static-file.conf:/etc/nginx/nginx.conf:ro
+      - ../fixtures/testfile-75k.html:/usr/share/nginx/html/testfile-75k.html:ro
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - wget -q -O - http://127.0.0.1/health | grep -qx ok
+      interval: 2s
+      timeout: 2s
+      retries: 10
+    networks:
+      - benchmark
+
+networks:
+  benchmark:
+    driver: bridge

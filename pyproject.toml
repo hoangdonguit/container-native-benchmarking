@@ -1,0 +1,9 @@
+[project]
+name = "container-native-benchmarking"
+version = "1.0.0"
+description = "Reproducible container and network performance analysis"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
